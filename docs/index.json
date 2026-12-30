@@ -13,9 +13,9 @@
     "name": "ticket-system",
     "path": "/home/runner/work/ticket-system/ticket-system",
     "branch": "main",
-    "head": "0794d2d",
-    "total_commits": 345,
-    "generated_at": "2026-12-29 16:09 UTC"
+    "head": "8cc41da",
+    "total_commits": 346,
+    "generated_at": "2026-12-30 15:43 UTC"
   },
   "package_roots": {},
   "stats": {
@@ -277,25 +277,25 @@
       "path": "docs/dashboard.html",
       "lang": "HTML",
       "loc": 1391,
-      "size": 89939,
-      "commits": 266,
-      "last_commit": "2026-12-28"
+      "size": 90065,
+      "commits": 267,
+      "last_commit": "2026-12-29"
     },
     {
       "path": "docs/index.db",
       "lang": "Other",
       "loc": 0,
       "size": 61440,
-      "commits": 266,
-      "last_commit": "2026-12-28"
+      "commits": 267,
+      "last_commit": "2026-12-29"
     },
     {
       "path": "docs/index.json",
       "lang": "Config",
       "loc": 0,
-      "size": 37826,
-      "commits": 266,
-      "last_commit": "2026-12-28"
+      "size": 37998,
+      "commits": 267,
+      "last_commit": "2026-12-29"
     },
     {
       "path": "docs/inspiration.md",
@@ -1505,6 +1505,10 @@
     },
     {
       "source": "scripts/create_radar_issues.py",
+      "target": "scripts/operator_feedback.py"
+    },
+    {
+      "source": "scripts/create_radar_issues.py",
       "target": "scripts/radar_ticket_lib.py"
     },
     {
@@ -1512,16 +1516,8 @@
       "target": "draft_issues.py"
     },
     {
-      "source": "scripts/create_radar_issues.py",
-      "target": "scripts/operator_feedback.py"
-    },
-    {
       "source": "scripts/dashboard_api.py",
       "target": "scripts/graph_lib.py"
-    },
-    {
-      "source": "scripts/dashboard_api.py",
-      "target": "scripts/request_issue.py"
     },
     {
       "source": "scripts/dashboard_api.py",
@@ -1530,6 +1526,10 @@
     {
       "source": "scripts/dashboard_api.py",
       "target": "scripts/operator_feedback.py"
+    },
+    {
+      "source": "scripts/dashboard_api.py",
+      "target": "scripts/request_issue.py"
     },
     {
       "source": "scripts/dashboard_refresh.py",
@@ -1541,19 +1541,19 @@
     },
     {
       "source": "scripts/github_intel.py",
-      "target": "scripts/reflect_cycle.py"
-    },
-    {
-      "source": "scripts/github_intel.py",
-      "target": "scripts/provenance_graph.py"
-    },
-    {
-      "source": "scripts/github_intel.py",
       "target": "scripts/pipeline_lib.py"
     },
     {
       "source": "scripts/github_intel.py",
+      "target": "scripts/reflect_cycle.py"
+    },
+    {
+      "source": "scripts/github_intel.py",
       "target": "scan.py"
+    },
+    {
+      "source": "scripts/github_intel.py",
+      "target": "scripts/provenance_graph.py"
     },
     {
       "source": "scripts/graph_delta.py",
@@ -1577,15 +1577,15 @@
     },
     {
       "source": "serve_dashboard.py",
-      "target": "scripts/repo_sync.py"
-    },
-    {
-      "source": "serve_dashboard.py",
       "target": "scripts/dashboard_api.py"
     },
     {
       "source": "serve_dashboard.py",
       "target": "scripts/cursor_agent.py"
+    },
+    {
+      "source": "serve_dashboard.py",
+      "target": "scripts/repo_sync.py"
     },
     {
       "source": "tests/test_agent_plan.py",
@@ -1613,15 +1613,15 @@
     },
     {
       "source": "tests/test_docgen.py",
+      "target": "scan.py"
+    },
+    {
+      "source": "tests/test_docgen.py",
       "target": "docgen.py"
     },
     {
       "source": "tests/test_docgen.py",
       "target": "draft_issues.py"
-    },
-    {
-      "source": "tests/test_docgen.py",
-      "target": "scan.py"
     },
     {
       "source": "tests/test_github_intel.py",
@@ -1637,19 +1637,19 @@
     },
     {
       "source": "tests/test_operator_feedback.py",
-      "target": "scripts/request_issue.py"
-    },
-    {
-      "source": "tests/test_operator_feedback.py",
       "target": "scripts/operator_feedback.py"
     },
     {
-      "source": "tests/test_pipeline_lib.py",
-      "target": "scripts/finalize_agent_run.py"
+      "source": "tests/test_operator_feedback.py",
+      "target": "scripts/request_issue.py"
     },
     {
       "source": "tests/test_pipeline_lib.py",
       "target": "scripts/pipeline_lib.py"
+    },
+    {
+      "source": "tests/test_pipeline_lib.py",
+      "target": "scripts/finalize_agent_run.py"
     },
     {
       "source": "tests/test_provenance_graph.py",
@@ -1661,10 +1661,6 @@
     },
     {
       "source": "tests/test_radar_report.py",
-      "target": "draft_issues.py"
-    },
-    {
-      "source": "tests/test_radar_report.py",
       "target": "scan.py"
     },
     {
@@ -1672,8 +1668,12 @@
       "target": "radar_report.py"
     },
     {
+      "source": "tests/test_radar_report.py",
+      "target": "draft_issues.py"
+    },
+    {
       "source": "tests/test_radar_tickets.py",
-      "target": "scripts/radar_ticket_lib.py"
+      "target": "scripts/operator_feedback.py"
     },
     {
       "source": "tests/test_radar_tickets.py",
@@ -1681,7 +1681,7 @@
     },
     {
       "source": "tests/test_radar_tickets.py",
-      "target": "scripts/operator_feedback.py"
+      "target": "scripts/radar_ticket_lib.py"
     },
     {
       "source": "tests/test_radar_tickets.py",
